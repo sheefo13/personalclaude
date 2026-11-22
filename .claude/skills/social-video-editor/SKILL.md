@@ -31,7 +31,8 @@ Work in the scratchpad. Never commit video files.
    out = speech end + ~0.05s). Cut internal pauses over ~0.3s with `cuts`. Aim for 15-35s.
 4. **Fix the transcript** – the ASR mangles brand and faith words. Always correct:
    Halal Haram Ratio (not "Honet Harm Rachio"), Muslim/Muslims (not "Muslin/museums"),
-   deen (not "deed"), and merge "going to" → "gonna" when that's what they said.
+   deen (not "deed"), The Arab Card Game (not "herb core game"), 3azuma / عزومة
+   (not "Azuma/Ozma/hazelmah"), and merge "going to" → "gonna" when that's what they said.
    Mark punchy words with `*` to highlight them in yellow (product name, emotion verbs,
    the hook payoff, CTA words).
 5. **Write the spec + render** – see `scripts/render.py` docstring for the JSON shape. Run
@@ -47,6 +48,9 @@ Work in the scratchpad. Never commit video files.
 
 ## Hooks & strategy (the manager part)
 
+- **User's rule: the hook names the audience by identity.** "Muslim" for Halal Haram
+  Ratio, "Arab" for The Arab Card Game, e.g. "POV: you found the perfect Muslim/Arab
+  social game". Every hook variant must keep that identity word; vary only the angle.
 - The first 1-2 seconds decide everything. Always use an **on-screen text hook**. When the
   spoken opener is soft, recommend re-filming with a stronger first line, or reorder clips
   so the best line comes first.
