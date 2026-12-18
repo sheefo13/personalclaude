@@ -104,7 +104,10 @@ text cards (`Box` = classic white TikTok text box at the top, `Tag` = product/CT
 - **User's copy taste:** keep on-screen text plain and direct. Leave out filler articles
   ("have *the* difficult conversations" reads as cringe) and leave out "please". Write
   "so hit all the buttons", not "so please hit all the buttons". Re-read every line for
-  words that pad it.
+  words that pad it. Write in the first person as the maker ("I made a game that…",
+  "help me get it into every Arab home"); the user liked that because it feels personal.
+  The "Muslim to Muslim" B cut is the template they liked: 3–4 real gameplay clips at 0.65x,
+  one text box that grows at ~3.2s, and the brand tag for the last ~2.3s.
 - The first 1-2 seconds decide everything. Always use an **on-screen text hook**. When the
   spoken opener is soft, recommend re-filming with a stronger first line, or reorder clips
   so the best line comes first.
