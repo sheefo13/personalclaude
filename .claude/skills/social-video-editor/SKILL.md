@@ -83,6 +83,10 @@ text cards (`Box` = classic white TikTok text box at the top, `Tag` = product/CT
 - **User's rule: the hook names the audience by identity.** "Muslim" for Halal Haram
   Ratio, "Arab" for The Arab Card Game, e.g. "POV: you found the perfect Muslim/Arab
   social game". Every hook variant must keep that identity word; vary only the angle.
+- **User's copy taste:** keep on-screen text plain and direct. Leave out filler articles
+  ("have *the* difficult conversations" reads as cringe) and leave out "please". Write
+  "so hit all the buttons", not "so please hit all the buttons". Re-read every line for
+  words that pad it.
 - The first 1-2 seconds decide everything. Always use an **on-screen text hook**. When the
   spoken opener is soft, recommend re-filming with a stronger first line, or reorder clips
   so the best line comes first.
