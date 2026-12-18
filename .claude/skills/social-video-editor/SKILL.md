@@ -24,14 +24,24 @@ to post it with, and tell them honestly what will and won't perform.
   ask the user to upload them in chat or trim them under 10 MB.
 - The user's Mac folders ("Media assets", "My Drive") are not available to cloud sessions.
   Use Drive instead.
+- **Two separate brands, two separate libraries. Never mix them.** The Arab Card Game (ACG)
+  has two products: **First Edition** ("Are You Really Arab Bro?") and the **Meme Edition**.
+  The Halal Haram Ratio is a different game for a different audience. When the user says
+  "both games" for ACG, they mean First Edition + Meme Edition. Never use HHR footage in an
+  ACG video, or the other way round.
 - **Arab Card Game library:** Drive folder "Media assets" (`1vrFgoWoJ14Xi3ahxu5P4OxhQsbSr1PHH`)
-  plus the **"Arab Card Game – Photo Catalog"** sheet. ACG *videos* are all over 10 MB, but the
-  photos are small. Use the photos as still B-roll (`"image"` shots in broll.py with a slow
-  push-in; `"fit": 470` shows the whole photo below the text box over a blurred backdrop).
-  HEIC files need `pip install pillow-heif` → convert to JPG (apply `exif_transpose`).
-  Strong ACG shots: Meme Edition box next to the keffiyeh-print Saytani cup (1FE48C8B…jpg),
-  Arabic coffee overhead (IMG_0370), "I Just Lost My Arab Card!" (IMG_3998), the khat
-  "Majority Wins" card (IMG_5963).
+  plus the **"Arab Card Game – Photo Catalog"** sheet. The folder has 300+ videos, and most
+  are over 10 MB. Page through *all* the results, because the small clips only show up on the
+  later pages. Good clips under 10 MB (all back camera, no mirroring):
+  - First Edition box opening on marble (IMG_5955, 1.6–3.2s)
+  - Meme card "What item was thrown at … Bush" (IMG_7031)
+  - Meme Edition box on a café table with tea (IMG_6293)
+  - "Majority Wins" khat card tossed onto the table (IMG_5960)
+  - Meme Edition box outside Qamaria (IMG_8927)
+  Skip the Snaptik/Snapinsta files and the hash-named .mov files that already have text burned in.
+  Photos work as still B-roll (`"image"` shots in broll.py; `"fit": 470` shows the whole photo
+  below the text box). HEIC needs `pillow-heif`, then convert to JPG with `exif_transpose`. Use
+  real video before stills: the user found the stills version weaker.
 - Phone clips mix the front camera (mirrored) and the back camera (not mirrored), so set `mirror` **per
   shot** and confirm by reading the product text in a frame.
 
