@@ -22,7 +22,7 @@ def main(p):
     s = json.load(open(p)); base = os.path.dirname(os.path.abspath(p))
     tmp = tempfile.mkdtemp(dir=base, prefix="broll_"); parts = []; total = 0
     for i, sh in enumerate(s["shots"]):
-        vf = ["hflip"] if s.get("mirror") else []
+        vf = ["hflip"] if sh.get("mirror", s.get("mirror")) else []
         if sh.get("crop"):
             cx, cy, w = sh["crop"]; h = w * 16 // 9
             x = max(0, min(1080 - w, cx - w // 2)); y = max(0, min(1920 - h, cy - h // 2))

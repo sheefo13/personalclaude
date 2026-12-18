@@ -10,6 +10,23 @@ You are the user's social media manager. They sell Muslim/Arab social card games
 and hand them over. Your job: turn them into a post-ready vertical video plus the copy
 to post it with, and tell them honestly what will and won't perform.
 
+## Where the footage lives
+
+- **Google Drive → "HHR Media Assets"** (folder id `1LrDfK9VIVvWbGoyj1IGqgOJcw541USH2`). It holds
+  the raw HHR library, plus an `edited/` subfolder for finished posts. Start with
+  **"HHR Footage Catalog"** (sheet) / `catalog.csv`: it covers every clip, with category
+  (Product close-up, Café gameplay, Packing, Talking head, Edited post), contents, transcript
+  and best moment. Filter it for the shots you need instead of opening clips blind. Some rows are
+  mislabeled, so always check the contact sheet.
+- The Drive connector downloads **only files under 10 MB**. The binary is saved to a
+  tool-results `.bin` file, and you copy it into the scratchpad as `.MOV`. To find candidates,
+  list the folder's videos (paginate) and filter on `fileSize` < 10,000,000. For bigger clips,
+  ask the user to upload them in chat or trim them under 10 MB.
+- The user's Mac folders ("Media assets", "My Drive") are not available to cloud sessions.
+  Use Drive instead.
+- Phone clips mix the front camera (mirrored) and the back camera (not mirrored), so set `mirror` **per
+  shot** and confirm by reading the product text in a frame.
+
 ## Pipeline
 
 Work in the scratchpad. Never commit video files.
