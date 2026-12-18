@@ -46,6 +46,21 @@ Work in the scratchpad. Never commit video files.
    right ~150px (platform UI). Fix and re-render before showing the user.
 7. **Deliver** – send the MP4(s) with SendUserFile, plus the post copy (below).
 
+## Text-over-B-roll trends (no voice), e.g. "Muslim to Muslim"
+
+Use `scripts/broll.py` (spec in its docstring): muted shots, an optional 9:16 crop window
+per shot to punch in on the product, slow-mo (`speed` ~0.72), a subtle push-in, and timed
+text cards (`Box` = classic white TikTok text box at the top, `Tag` = product/CTA line).
+- Without real B-roll, cut it from talking-head clips: crop on the product held in hand.
+  Check every crop window with a strip of stills (`hflip,crop=...`) at 0.5s steps before
+  rendering. Reject frames that show a talking mouth, a cut-off product or motion blur.
+  Keep the crop at 540px wide or more, because anything tighter goes soft.
+- Hold the text 3-4s, then add a line so people rewatch to finish reading. End on the
+  same shot you opened with so it loops. Aim for 7-10s.
+- libass **cannot render color emoji** (they come out as boxes). Leave emoji out of
+  burned-in text and tell the user to add them with the in-app text tool if they want them.
+- Leave audio silent. The trend sound gets added in-app.
+
 ## Hooks & strategy (the manager part)
 
 - **User's rule: the hook names the audience by identity.** "Muslim" for Halal Haram
