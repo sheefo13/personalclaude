@@ -6,7 +6,8 @@ Spec:
   "output": "out.mp4", "mirror": true,
   "shots": [ {"image": "photo.jpg", "dur": 2.0, "focus": [fx, fy], "zoom": 1.08, "fit": 480},  # still photo; fit = show whole photo at y px over blur
              {"src": "a.mov", "start": 0.0, "dur": 2.4,
-              "crop": [cx, cy, w]}  # optional 9:16 punch-in window in the upright 1080x1920 frame
+              "crop": [cx, cy, w],  # optional 9:16 punch-in window in the upright 1080x1920 frame
+              "shift": 300}         # optional: slide the frame down N px over a blurred copy (faces clear the text box)
            ],
   "cards": [ {"text": "line1\\Nline2", "start": 0, "end": 9.0, "style": "Box"|"Big"|"Tag"} ],
   "speed": 0.75,                 # optional global/per-shot slow-mo
@@ -46,6 +47,9 @@ def main(p):
             cx, cy, w = sh["crop"]; h = w * 16 // 9
             x = max(0, min(1080 - w, cx - w // 2)); y = max(0, min(1920 - h, cy - h // 2))
             vf.append(f"crop={w}:{h}:{x}:{y}")
+        if sh.get("shift"):  # push the frame down by `shift` px over a blurred copy, so faces clear the text box
+            dy = int(sh["shift"])
+            vf.append(f"scale=1080:1920,setsar=1,split[a][b];[a]boxblur=30:3,eq=brightness=-0.12[bg];[bg][b]overlay=0:{dy}")
         sp = sh.get("speed", s.get("speed", 1.0))  # <1 = slow motion (dreamy B-roll)
         od = sh["dur"] / sp; n = int(od * FPS)
         vf += [f"setpts=PTS/{sp}", f"fps={FPS}", f"scale={W*2}:{H*2}:flags=lanczos",

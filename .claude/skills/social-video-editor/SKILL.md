@@ -32,12 +32,17 @@ to post it with, and tell them honestly what will and won't perform.
 - **Arab Card Game library:** Drive folder "Media assets" (`1vrFgoWoJ14Xi3ahxu5P4OxhQsbSr1PHH`)
   plus the **"Arab Card Game – Photo Catalog"** sheet. The folder has 300+ videos, and most
   are over 10 MB. Page through *all* the results, because the small clips only show up on the
-  later pages. Good clips under 10 MB (all back camera, no mirroring):
-  - First Edition box opening on marble (IMG_5955, 1.6–3.2s)
-  - Meme card "What item was thrown at … Bush" (IMG_7031)
-  - Meme Edition box on a café table with tea (IMG_6293)
-  - "Majority Wins" khat card tossed onto the table (IMG_5960)
-  - Meme Edition box outside Qamaria (IMG_8927)
+  later pages. **Tell the editions apart by their look:** the First Edition box is white
+  ("Are You Really Arab Bro?" on the lid) and its cards are white with a flag in the corner. The
+  Meme Edition box is dark charcoal with the cartoon face and "MEME EDITION", and its cards are
+  dark gray with white text.
+  Good clips under 10 MB (all back camera, no mirroring):
+  - First Edition: box opening (IMG_5955, 1.6–3.2s); the Bush shoe card (IMG_7031, IMG_7033);
+    a card held up in a café with tea (IMG_6293, IMG_6295); the khat "Majority Wins" card toss (IMG_5960)
+  - Meme Edition: the box standing next to a Qamaria drink (IMG_8929, 2.8–3.7s); the "wedding DJ"
+    card on the table (IMG_8918, 0–1.5s); a woman reading cards (IMG_8915, ~4–5.6s); a woman
+    laughing (IMG_8924, 3.4–4.8s; IMG_8920, 0.9–2.3s, covering her mouth); the box on asphalt (IMG_8927, 0–1s)
+  Faces sit high in the frame, so use `"shift": 600-640` to push them below the text box.
   Skip the Snaptik/Snapinsta files and the hash-named .mov files that already have text burned in.
   Photos work as still B-roll (`"image"` shots in broll.py; `"fit": 470` shows the whole photo
   below the text box). HEIC needs `pillow-heif`, then convert to JPG with `exif_transpose`. Use
