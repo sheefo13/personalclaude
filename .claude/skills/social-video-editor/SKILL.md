@@ -24,6 +24,14 @@ to post it with, and tell them honestly what will and won't perform.
   ask the user to upload them in chat or trim them under 10 MB.
 - The user's Mac folders ("Media assets", "My Drive") are not available to cloud sessions.
   Use Drive instead.
+- **Arab Card Game library:** Drive folder "Media assets" (`1vrFgoWoJ14Xi3ahxu5P4OxhQsbSr1PHH`)
+  plus the **"Arab Card Game – Photo Catalog"** sheet. ACG *videos* are all over 10 MB, but the
+  photos are small. Use the photos as still B-roll (`"image"` shots in broll.py with a slow
+  push-in; `"fit": 470` shows the whole photo below the text box over a blurred backdrop).
+  HEIC files need `pip install pillow-heif` → convert to JPG (apply `exif_transpose`).
+  Strong ACG shots: Meme Edition box next to the keffiyeh-print Saytani cup (1FE48C8B…jpg),
+  Arabic coffee overhead (IMG_0370), "I Just Lost My Arab Card!" (IMG_3998), the khat
+  "Majority Wins" card (IMG_5963).
 - Phone clips mix the front camera (mirrored) and the back camera (not mirrored), so set `mirror` **per
   shot** and confirm by reading the product text in a frame.
 
